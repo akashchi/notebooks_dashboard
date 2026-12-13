@@ -398,6 +398,13 @@
    "attempt": 1,
    "file": "runs/2026-12-12_48905922354.json",
    "nightly_date": "2026-12-12"
+  },
+  "49045993568": {
+   "artifact_created_at": "2026-12-13T03:25:36Z",
+   "artifact_id": 16653368490,
+   "attempt": 1,
+   "file": "runs/2026-12-13_49045993568.json",
+   "nightly_date": "2026-12-13"
   }
  }
 }
