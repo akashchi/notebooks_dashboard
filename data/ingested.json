@@ -405,6 +405,20 @@
    "attempt": 1,
    "file": "runs/2026-12-13_49045993568.json",
    "nightly_date": "2026-12-13"
+  },
+  "49185474930": {
+   "artifact_created_at": "2026-12-14T03:55:49Z",
+   "artifact_id": 16716265298,
+   "attempt": 1,
+   "file": "runs/2026-12-14_49185474930.json",
+   "nightly_date": "2026-12-14"
+  },
+  "49429422897": {
+   "artifact_created_at": "2026-12-15T04:32:30Z",
+   "artifact_id": 16843637885,
+   "attempt": 1,
+   "file": "runs/2026-12-15_49429422897.json",
+   "nightly_date": "2026-12-15"
   }
  }
 }
