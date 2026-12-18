@@ -433,6 +433,13 @@
    "attempt": 1,
    "file": "runs/2026-12-17_49940386353.json",
    "nightly_date": "2026-12-17"
+  },
+  "50191564604": {
+   "artifact_created_at": "2026-12-18T04:01:14Z",
+   "artifact_id": 17193980042,
+   "attempt": 1,
+   "file": "runs/2026-12-18_50191564604.json",
+   "nightly_date": "2026-12-18"
   }
  }
 }
