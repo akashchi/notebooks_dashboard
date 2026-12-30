@@ -517,6 +517,13 @@
    "attempt": 1,
    "file": "runs/2026-12-29_52416791161.json",
    "nightly_date": "2026-12-29"
+  },
+  "52645029072": {
+   "artifact_created_at": "2026-12-30T03:10:04Z",
+   "artifact_id": 18206902342,
+   "attempt": 1,
+   "file": "runs/2026-12-30_52645029072.json",
+   "nightly_date": "2026-12-30"
   }
  }
 }
