@@ -538,6 +538,13 @@
    "attempt": 1,
    "file": "runs/2027-01-01_53061798439.json",
    "nightly_date": "2027-01-01"
+  },
+  "53222066819": {
+   "artifact_created_at": "2027-01-02T04:11:38Z",
+   "artifact_id": 18443749770,
+   "attempt": 1,
+   "file": "runs/2027-01-02_53222066819.json",
+   "nightly_date": "2027-01-02"
   }
  }
 }
